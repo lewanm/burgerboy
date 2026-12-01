@@ -11,8 +11,7 @@ extends CharacterBody2D
 @onready var interaction_area: Area2D = $InteractionPivot/InteractionArea
 
 var current_station: BaseStation = null
-
-var held_item: Variant = null # Recibirá el Resource o Dictionary del ítem en Fase 2
+var held_item: ItemData = null
 var can_move: bool = true
 var facing_direction: Vector2 = Vector2.DOWN
 
@@ -26,7 +25,6 @@ func _physics_process(_delta: float) -> void:
 		_update_animation(Vector2.ZERO)
 		return
 
-	# W/Up = move_backward | S/Down = move_forward
 	var input_dir := Input.get_vector("move_left", "move_right", "move_up", "move_down")
 	velocity = input_dir * move_speed
 	move_and_slide()
@@ -39,19 +37,11 @@ func _physics_process(_delta: float) -> void:
 	_update_closest_station()
 
 # Método público para equipar o vaciar el ítem en mano desde las estaciones
-func set_held_item(item: Variant) -> void:
+func set_held_item(item: ItemData) -> void:
 	held_item = item
-	var tex: Texture2D = null
-
 	if held_item != null:
-		if held_item is Dictionary:
-			tex = held_item.get("sprite")
-		elif "sprite" in held_item:
-			tex = held_item.sprite
-
-	if tex != null:
-		held_item_sprite.texture = tex
-		held_item_sprite.visible = true
+		held_item_sprite.texture = held_item.get_current_texture()
+		held_item_sprite.visible = held_item_sprite.texture != null
 	else:
 		held_item_sprite.texture = null
 		held_item_sprite.visible = false

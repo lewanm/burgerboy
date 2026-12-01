@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://crlqiaaiiq2xn"]
+
+[ext_resource type="Script" uid="uid://cbxekf858oiln" path="res://scenes/ui/RadialMenu.gd" id="1_rwrmv"]
+[ext_resource type="Texture2D" uid="uid://cqdwromric3gr" path="res://assets/sprites/ui/radialSlot.png" id="2_ltcld"]
+
+[node name="RadialMenu" type="Control" unique_id=1722925285]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rwrmv")
+
+[node name="SlotTop" type="Node2D" parent="." unique_id=956686144]
+position = Vector2(0, -55)
+
+[node name="BgSprite" type="Sprite2D" parent="SlotTop" unique_id=1042826279]
+texture = ExtResource("2_ltcld")
+
+[node name="IconSprite" type="Sprite2D" parent="SlotTop" unique_id=1397743910]
+
+[node name="SlotRight" type="Node2D" parent="." unique_id=195211008]
+position = Vector2(55, 0)
+rotation = 1.5707964
+
+[node name="BgSprite" type="Sprite2D" parent="SlotRight" unique_id=1484984830]
+texture = ExtResource("2_ltcld")
+
+[node name="IconSprite" type="Sprite2D" parent="SlotRight" unique_id=771610501]
+rotation = -1.5707964
+
+[node name="SlotBottom" type="Node2D" parent="." unique_id=1446887589]
+position = Vector2(0, 55)
+rotation = 3.1415927
+
+[node name="BgSprite" type="Sprite2D" parent="SlotBottom" unique_id=76808972]
+texture = ExtResource("2_ltcld")
+
+[node name="IconSprite" type="Sprite2D" parent="SlotBottom" unique_id=986074394]
+rotation = -3.1415927
+
+[node name="SlotLeft" type="Node2D" parent="." unique_id=1123820022]
+position = Vector2(-55, 0)
+rotation = 4.712389
+
+[node name="BgSprite" type="Sprite2D" parent="SlotLeft" unique_id=1620009217]
+texture = ExtResource("2_ltcld")
+
+[node name="IconSprite" type="Sprite2D" parent="SlotLeft" unique_id=804267295]
+rotation = -4.712389
