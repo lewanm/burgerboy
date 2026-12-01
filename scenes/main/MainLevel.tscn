@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://dgm6lpnswc5al" path="res://assets/sprites/scenery/main_scenery.png" id="1_sq0qn"]
 [ext_resource type="PackedScene" uid="uid://cpoeb7m6buqqi" path="res://scenes/player/player.tscn" id="2_ifbmq"]
+[ext_resource type="Script" uid="uid://bt4g5r8f0quer" path="res://scenes/stations/BaseStation.gd" id="3_77hjr"]
+[ext_resource type="Texture2D" uid="uid://cbp7rhx18l27w" path="res://assets/sprites/stations/cocina.png" id="4_6ncrk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sq0qn"]
 size = Vector2(1091, 28)
@@ -20,6 +22,9 @@ size = Vector2(629, 58)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b74ul"]
 size = Vector2(61, 228)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iaubb"]
+size = Vector2(49, 55)
 
 [node name="MainLevel" type="Node2D" unique_id=1632867008]
 
@@ -54,5 +59,25 @@ shape = SubResource("RectangleShape2D_6ncrk")
 position = Vector2(823.5, 327)
 shape = SubResource("RectangleShape2D_b74ul")
 
-[node name="Player" parent="." unique_id=1633169057 instance=ExtResource("2_ifbmq")]
+[node name="Entities" type="Node2D" parent="." unique_id=1446130068]
+y_sort_enabled = true
+
+[node name="Player" parent="Entities" unique_id=1633169057 instance=ExtResource("2_ifbmq")]
 position = Vector2(461, 346)
+
+[node name="Stations" type="Node2D" parent="Entities" unique_id=587548242]
+y_sort_enabled = true
+
+[node name="TestStation" type="StaticBody2D" parent="Entities/Stations" unique_id=1965794728]
+position = Vector2(340, 242)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("3_77hjr")
+station_name = "Plancha de Prueba"
+
+[node name="Sprite2D" type="Sprite2D" parent="Entities/Stations/TestStation" unique_id=692793607]
+texture = ExtResource("4_6ncrk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Entities/Stations/TestStation" unique_id=1481305440]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_iaubb")

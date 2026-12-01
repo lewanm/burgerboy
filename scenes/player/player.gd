@@ -8,6 +8,9 @@ extends CharacterBody2D
 @onready var held_item_sprite: Sprite2D = $HoldPoint/HeldItemSprite
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
 @onready var interaction_pivot: Node2D = $InteractionPivot
+@onready var interaction_area: Area2D = $InteractionPivot/InteractionArea
+
+var current_station: BaseStation = null
 
 var held_item: Variant = null # Recibirá el Resource o Dictionary del ítem en Fase 2
 var can_move: bool = true
@@ -33,6 +36,7 @@ func _physics_process(_delta: float) -> void:
 		_update_interaction_pivot(input_dir)
 
 	_update_animation(input_dir)
+	_update_closest_station()
 
 # Método público para equipar o vaciar el ítem en mano desde las estaciones
 func set_held_item(item: Variant) -> void:
@@ -72,3 +76,30 @@ func _update_animation(dir: Vector2) -> void:
 	var anim_name := hold_prefix + state_prefix + dir_suffix
 	if anim_player.has_animation(anim_name) and anim_player.current_animation != anim_name:
 		anim_player.play(anim_name)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if not can_move:
+		return
+
+	if event.is_action_pressed("interact") and current_station != null:
+		current_station.interact(self)
+		get_viewport().set_input_as_handled()
+
+func _update_closest_station() -> void:
+	var overlapping := interaction_area.get_overlapping_bodies()
+	var closest: BaseStation = null
+	var min_dist := INF
+
+	for body in overlapping:
+		if body is BaseStation:
+			var dist := interaction_pivot.global_position.distance_squared_to(body.global_position)
+			if dist < min_dist:
+				min_dist = dist
+				closest = body
+
+	if closest != current_station:
+		if current_station != null:
+			current_station.set_highlighted(false)
+		current_station = closest
+		if current_station != null:
+			current_station.set_highlighted(true)
