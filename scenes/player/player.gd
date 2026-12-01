@@ -75,7 +75,10 @@ func _update_animation(dir: Vector2) -> void:
 
 	var anim_name := hold_prefix + state_prefix + dir_suffix
 	if anim_player.has_animation(anim_name) and anim_player.current_animation != anim_name:
+		var was_idle := anim_player.current_animation.contains("idle")
 		anim_player.play(anim_name)
+		if is_moving and was_idle:
+			anim_player.seek(0.125, true)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not can_move:
