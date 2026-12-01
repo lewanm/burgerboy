@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d1os275yuuddp"]
 
 [ext_resource type="Texture2D" uid="uid://dgm6lpnswc5al" path="res://assets/sprites/scenery/main_scenery.png" id="1_sq0qn"]
+[ext_resource type="PackedScene" uid="uid://cpoeb7m6buqqi" path="res://scenes/player/player.tscn" id="2_ifbmq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sq0qn"]
 size = Vector2(1091, 28)
@@ -52,3 +53,6 @@ shape = SubResource("RectangleShape2D_6ncrk")
 [node name="CounterRightKitchen" type="CollisionShape2D" parent="WorldCollisions" unique_id=1970705325]
 position = Vector2(823.5, 327)
 shape = SubResource("RectangleShape2D_b74ul")
+
+[node name="Player" parent="." unique_id=1633169057 instance=ExtResource("2_ifbmq")]
+position = Vector2(461, 346)
