@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://xwt3i3qu30ev"]
+
+[ext_resource type="Texture2D" uid="uid://rck8pbfqx3jl" path="res://assets/sprites/food/fires_cooked.png" id="1_wldfg"]
+[ext_resource type="Texture2D" uid="uid://wnkmykjsr8c1" path="res://assets/sprites/food/fries_raw.png" id="2_vw1ow"]
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="2_wldfg"]
+
+[resource]
+script = ExtResource("2_wldfg")
+id = "fries"
+display_name = "Papas Fritas"
+can_cook = true
+raw_texture = ExtResource("2_vw1ow")
+cooked_texture = ExtResource("1_wldfg")
+burnt_texture = ExtResource("1_wldfg")
+current_state = 1
+metadata/_custom_type_script = "uid://cmlrex3rhdkos"

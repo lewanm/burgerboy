@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b6t15v384qanj"]
+
+[ext_resource type="Texture2D" uid="uid://kkq8jfxrmhys" path="res://assets/sprites/food/hamburger_cooked.png" id="1_tmt1a"]
+[ext_resource type="Texture2D" uid="uid://qwctltah7bku" path="res://assets/sprites/food/hamburger_raw.png" id="2_60faq"]
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="2_tmt1a"]
+
+[resource]
+script = ExtResource("2_tmt1a")
+id = "hamburger"
+display_name = "Hamburguesa"
+can_cook = true
+raw_texture = ExtResource("2_60faq")
+cooked_texture = ExtResource("1_tmt1a")
+burnt_texture = ExtResource("1_tmt1a")
+current_state = 1
+metadata/_custom_type_script = "uid://cmlrex3rhdkos"

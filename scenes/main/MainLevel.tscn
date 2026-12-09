@@ -4,12 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cpoeb7m6buqqi" path="res://scenes/player/Player.tscn" id="2_ifbmq"]
 [ext_resource type="PackedScene" uid="uid://cfwrcq1ga3uyx" path="res://scenes/stations/DrinkStation.tscn" id="3_77hjr"]
 [ext_resource type="PackedScene" uid="uid://crlqiaaiiq2xn" path="res://scenes/ui/RadialMenu.tscn" id="3_js8fh"]
-[ext_resource type="Script" uid="uid://f6pe6csjkps2" path="res://scenes/stations/DispenserStation.gd" id="4_b74ul"]
-[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="5_lcehq"]
-[ext_resource type="Resource" uid="uid://dhf8qlhi5p21t" path="res://resources/RedDrink.tres" id="6_k4wn3"]
-[ext_resource type="Resource" uid="uid://cx5x3naxkl14i" path="res://resources/YellowDrink.tres" id="7_0phbq"]
-[ext_resource type="Resource" uid="uid://csrdl5ncrxwfo" path="res://resources/GreenDrink.tres" id="8_y4yox"]
-[ext_resource type="Resource" uid="uid://b6a5rnswf26cr" path="res://resources/BlueDrink.tres" id="9_q336u"]
+[ext_resource type="PackedScene" uid="uid://dko5dkrom3tcm" path="res://scenes/stations/FridgeStation.tscn" id="5_6ncrk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sq0qn"]
 size = Vector2(1091, 28)
@@ -73,12 +68,12 @@ move_speed = 220.0
 y_sort_enabled = true
 
 [node name="DrinkStation" parent="Entities/Stations" unique_id=434012941 node_paths=PackedStringArray("radial_menu") instance=ExtResource("3_77hjr")]
-position = Vector2(240, 216)
-script = ExtResource("4_b74ul")
+position = Vector2(240, 208)
 radial_menu = NodePath("../../../CanvasLayer/RadialMenu")
-items = Array[ExtResource("5_lcehq")]([ExtResource("6_k4wn3"), ExtResource("7_0phbq"), ExtResource("8_y4yox"), ExtResource("9_q336u")])
-initial_state = 0
-station_name = "Maquina de Bebidas"
+
+[node name="FridgeStation" parent="Entities/Stations" unique_id=950792939 node_paths=PackedStringArray("radial_menu") instance=ExtResource("5_6ncrk")]
+position = Vector2(504, 211.645)
+radial_menu = NodePath("../../../CanvasLayer/RadialMenu")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1586029450]
 

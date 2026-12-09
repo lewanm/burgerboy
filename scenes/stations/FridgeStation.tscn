@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dko5dkrom3tcm"]
+
+[ext_resource type="Script" uid="uid://f6pe6csjkps2" path="res://scenes/stations/DispenserStation.gd" id="1_3vg1f"]
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="2_ol3eu"]
+[ext_resource type="Resource" uid="uid://xwt3i3qu30ev" path="res://resources/Fries.tres" id="3_od3lo"]
+[ext_resource type="Resource" uid="uid://b6t15v384qanj" path="res://resources/Hamburger.tres" id="4_ch5xa"]
+[ext_resource type="Texture2D" uid="uid://xgsea445sdms" path="res://assets/sprites/stations/heladera.png" id="7_3vg1f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iaubb"]
+size = Vector2(48, 112)
+
+[node name="FridgeStation" type="StaticBody2D" unique_id=434012941]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_3vg1f")
+items = Array[ExtResource("2_ol3eu")]([ExtResource("3_od3lo"), ExtResource("4_ch5xa")])
+initial_state = 1
+station_name = "Heladera"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=260149261]
+texture = ExtResource("7_3vg1f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=321559923]
+shape = SubResource("RectangleShape2D_iaubb")
