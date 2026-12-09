@@ -1,6 +1,33 @@
 [gd_scene format=3 uid="uid://d1os275yuuddp"]
 
 [ext_resource type="Texture2D" uid="uid://dgm6lpnswc5al" path="res://assets/sprites/scenery/main_scenery.png" id="1_sq0qn"]
+[ext_resource type="PackedScene" uid="uid://cpoeb7m6buqqi" path="res://scenes/player/Player.tscn" id="2_ifbmq"]
+[ext_resource type="PackedScene" uid="uid://cfwrcq1ga3uyx" path="res://scenes/stations/DrinkStation.tscn" id="3_77hjr"]
+[ext_resource type="PackedScene" uid="uid://crlqiaaiiq2xn" path="res://scenes/ui/RadialMenu.tscn" id="3_js8fh"]
+[ext_resource type="Script" uid="uid://f6pe6csjkps2" path="res://scenes/stations/DispenserStation.gd" id="4_b74ul"]
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="5_lcehq"]
+[ext_resource type="Resource" uid="uid://dhf8qlhi5p21t" path="res://resources/RedDrink.tres" id="6_k4wn3"]
+[ext_resource type="Resource" uid="uid://cx5x3naxkl14i" path="res://resources/YellowDrink.tres" id="7_0phbq"]
+[ext_resource type="Resource" uid="uid://csrdl5ncrxwfo" path="res://resources/GreenDrink.tres" id="8_y4yox"]
+[ext_resource type="Resource" uid="uid://b6a5rnswf26cr" path="res://resources/BlueDrink.tres" id="9_q336u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sq0qn"]
+size = Vector2(1091, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ifbmq"]
+size = Vector2(27, 438)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_js8fh"]
+size = Vector2(25, 545)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_77hjr"]
+size = Vector2(956, 107)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ncrk"]
+size = Vector2(629, 58)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b74ul"]
+size = Vector2(61, 228)
 
 [node name="MainLevel" type="Node2D" unique_id=1632867008]
 
@@ -12,9 +39,47 @@ centered = false
 collision_mask = 0
 
 [node name="WallTop" type="CollisionShape2D" parent="WorldCollisions" unique_id=974461289]
+position = Vector2(709.5, 17)
+shape = SubResource("RectangleShape2D_sq0qn")
 
 [node name="WallLeftDriveThru" type="CollisionShape2D" parent="WorldCollisions" unique_id=664755762]
+position = Vector2(150.5, 222)
+shape = SubResource("RectangleShape2D_ifbmq")
 
 [node name="WallRightLobby" type="CollisionShape2D" parent="WorldCollisions" unique_id=977406183]
+position = Vector2(1267.5, 275.5)
+shape = SubResource("RectangleShape2D_js8fh")
+
+[node name="WallDown" type="CollisionShape2D" parent="WorldCollisions" unique_id=9771881]
+position = Vector2(617, 494.5)
+shape = SubResource("RectangleShape2D_77hjr")
 
 [node name="CounterTopKitchen" type="CollisionShape2D" parent="WorldCollisions" unique_id=2059373562]
+position = Vector2(478.5, 242)
+shape = SubResource("RectangleShape2D_6ncrk")
+
+[node name="CounterRightKitchen" type="CollisionShape2D" parent="WorldCollisions" unique_id=1970705325]
+position = Vector2(823.5, 327)
+shape = SubResource("RectangleShape2D_b74ul")
+
+[node name="Entities" type="Node2D" parent="." unique_id=1446130068]
+y_sort_enabled = true
+
+[node name="Player" parent="Entities" unique_id=1633169057 instance=ExtResource("2_ifbmq")]
+position = Vector2(461, 346)
+move_speed = 220.0
+
+[node name="Stations" type="Node2D" parent="Entities" unique_id=587548242]
+y_sort_enabled = true
+
+[node name="DrinkStation" parent="Entities/Stations" unique_id=434012941 node_paths=PackedStringArray("radial_menu") instance=ExtResource("3_77hjr")]
+position = Vector2(240, 216)
+script = ExtResource("4_b74ul")
+radial_menu = NodePath("../../../CanvasLayer/RadialMenu")
+items = Array[ExtResource("5_lcehq")]([ExtResource("6_k4wn3"), ExtResource("7_0phbq"), ExtResource("8_y4yox"), ExtResource("9_q336u")])
+initial_state = 0
+station_name = "Maquina de Bebidas"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1586029450]
+
+[node name="RadialMenu" parent="CanvasLayer" unique_id=1722925285 instance=ExtResource("3_js8fh")]

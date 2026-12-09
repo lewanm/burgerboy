@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://btcykefg4qahj"]
+
+[ext_resource type="Script" uid="uid://bt4g5r8f0quer" path="res://scenes/stations/BaseStation.gd" id="1_c3i4d"]
+
+[node name="BaseStation" type="StaticBody2D" unique_id=1388463956]
+script = ExtResource("1_c3i4d")

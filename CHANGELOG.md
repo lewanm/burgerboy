@@ -1,14 +1,9 @@
 # Changelog - BurgerBoy
 
-Todos los cambios notables de este proyecto serán documentados en este archivo.
-
-## [Unreleased]
+## [0.1.0] - 2026-12-01 (Fase 1: Base Jugable y Movimiento)
 ### Added
-- Estructura inicial del proyecto y GDD base.
-
-## [0.1.0] - Pendiente (Cierre Fase 1)
-### Added
-- Configuración de proyecto en Godot 4.7.2 (1280x720, capas de colisión e Input Map).
-- Escenario base con YSort y colisiones de cocina/comedor.
-- Controlador de jugador en 8 direcciones con PuntoAgarre dinámico.
-- Detección contextual de estaciones y componente de Menú Radial por teclado.
+- Estructura inicial del proyecto en Godot 4.7.2 (`1280x720`) y escena base `MainLevel`.
+- Controlador de `Player` con movimiento en 4 direcciones, animaciones sincronizadas (`idle` / `walk` / `hold`) y pivote de interacción.
+- Sistema base de estaciones interactuables (`BaseStation`) con resaltado de proximidad.
+- Sistema de ítems fuertemente tipado mediante recursos `ItemData` (`.tres`) con soporte de estados (`DEFAULT`, `RAW`, `COOKED`, `BURNT`).
+- Menú radial genérico (`RadialMenu`) de 1 a 4 opciones y estación dispensadora configurable (`DispenserStation`).

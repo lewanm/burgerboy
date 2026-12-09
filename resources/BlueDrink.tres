@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b6a5rnswf26cr"]
+
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="1_6tywv"]
+[ext_resource type="Texture2D" uid="uid://cstrpfnbnaluh" path="res://assets/sprites/food/blue_soda.png" id="1_xtlk5"]
+
+[resource]
+script = ExtResource("1_6tywv")
+id = "drink_blue"
+display_name = "Bebida Celeste"
+default_texture = ExtResource("1_xtlk5")
+metadata/_custom_type_script = "uid://cmlrex3rhdkos"
