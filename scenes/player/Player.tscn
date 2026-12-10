@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://cpoeb7m6buqqi"]
+[gd_scene format=3 uid="uid://c8gyb1o4vbd66"]
 
 [ext_resource type="Texture2D" uid="uid://bm2a4x5o8d2yy" path="res://assets/sprites/player/player_walking.png" id="1_8afob"]
 [ext_resource type="Script" uid="uid://b5w7m4wud07ug" path="res://scenes/player/Player.gd" id="1_gmlin"]

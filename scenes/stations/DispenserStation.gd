@@ -42,6 +42,9 @@ func _on_item_selected(option_data: Variant) -> void:
 		_give_item_to_player(_active_player, item)
 
 func _on_menu_closed() -> void:
+	if radial_menu != null and radial_menu.option_selected.is_connected(_on_item_selected):
+		radial_menu.option_selected.disconnect(_on_item_selected)
+
 	if _active_player != null:
 		_active_player.can_move = true
 		_active_player = null
