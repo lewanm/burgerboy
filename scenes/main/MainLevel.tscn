@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://d1os275yuuddp"]
 
 [ext_resource type="Texture2D" uid="uid://dgm6lpnswc5al" path="res://assets/sprites/scenery/main_scenery.png" id="1_sq0qn"]
-[ext_resource type="PackedScene" uid="uid://cpoeb7m6buqqi" path="res://scenes/player/Player.tscn" id="2_ifbmq"]
+[ext_resource type="PackedScene" uid="uid://cpoeb7m6buqqi" path="res://scenes/player/player.tscn" id="2_ifbmq"]
 [ext_resource type="PackedScene" uid="uid://cfwrcq1ga3uyx" path="res://scenes/stations/DrinkStation.tscn" id="3_77hjr"]
 [ext_resource type="PackedScene" uid="uid://crlqiaaiiq2xn" path="res://scenes/ui/RadialMenu.tscn" id="3_js8fh"]
 [ext_resource type="PackedScene" uid="uid://dko5dkrom3tcm" path="res://scenes/stations/FridgeStation.tscn" id="5_6ncrk"]
+[ext_resource type="PackedScene" uid="uid://dcqrkbvuar2hg" path="res://scenes/stations/TrashStation.tscn" id="5_b74ul"]
+[ext_resource type="PackedScene" uid="uid://dl155xabdhhvj" path="res://scenes/stations/BunCrateStation.tscn" id="6_lcehq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sq0qn"]
 size = Vector2(1091, 28)
@@ -74,6 +76,13 @@ radial_menu = NodePath("../../../CanvasLayer/RadialMenu")
 [node name="FridgeStation" parent="Entities/Stations" unique_id=950792939 node_paths=PackedStringArray("radial_menu") instance=ExtResource("5_6ncrk")]
 position = Vector2(504, 211.645)
 radial_menu = NodePath("../../../CanvasLayer/RadialMenu")
+
+[node name="TrashStation" parent="Entities/Stations" unique_id=1388463956 instance=ExtResource("5_b74ul")]
+position = Vector2(232, 376)
+
+[node name="BunCrateStation" parent="Entities/Stations" unique_id=107297693 instance=ExtResource("6_lcehq")]
+position = Vector2(656, 216)
+scale = Vector2(0.75, 0.75)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1586029450]
 

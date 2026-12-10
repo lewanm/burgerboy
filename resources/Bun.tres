@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cbufk4druwrmm"]
+
+[ext_resource type="Texture2D" uid="uid://bnekdcap5haqc" path="res://assets/sprites/food/pan.png" id="1_g14bm"]
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="2_5p4ge"]
+
+[resource]
+script = ExtResource("2_5p4ge")
+id = "drink_yellow"
+display_name = "Bebida Amarilla"
+default_texture = ExtResource("1_g14bm")
+metadata/_custom_type_script = "uid://cmlrex3rhdkos"

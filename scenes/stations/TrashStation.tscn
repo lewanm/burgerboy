@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dcqrkbvuar2hg"]
+
+[ext_resource type="PackedScene" uid="uid://btcykefg4qahj" path="res://scenes/stations/BaseStation.tscn" id="1_p2mtb"]
+[ext_resource type="Script" uid="uid://bhtu8upgdclec" path="res://scenes/stations/TrashStation.gd" id="2_c0g7a"]
+[ext_resource type="Texture2D" uid="uid://bs2c87463ljhq" path="res://assets/sprites/stations/trash.png" id="3_oskl6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2mtb"]
+size = Vector2(20, 33.5)
+
+[node name="TrashStation" unique_id=1388463956 instance=ExtResource("1_p2mtb")]
+script = ExtResource("2_c0g7a")
+station_name = "Tacho de Basura"
+
+[node name="Sprite2D" parent="." index="0" unique_id=195431342]
+position = Vector2(0, -30)
+texture = ExtResource("3_oskl6")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1863894798]
+position = Vector2(-0.75, -15)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_p2mtb")
