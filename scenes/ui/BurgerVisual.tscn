@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://do8tiposf5lle"]
+
+[ext_resource type="Script" uid="uid://con77smpv4b55" path="res://scenes/ui/BurgerVisual.gd" id="1_5vrpn"]
+[ext_resource type="Texture2D" uid="uid://dce743bgts1hs" path="res://assets/sprites/food/ingredients/bottom.png" id="1_oh5sf"]
+[ext_resource type="Texture2D" uid="uid://kkq8jfxrmhys" path="res://assets/sprites/food/hamburger_cooked.png" id="2_5vrpn"]
+[ext_resource type="Texture2D" uid="uid://tmxaam6osmf3" path="res://assets/sprites/food/ingredients/tomate.png" id="3_i4dwh"]
+[ext_resource type="Texture2D" uid="uid://ddpgpjm41qync" path="res://assets/sprites/food/ingredients/lechuga.png" id="4_db0ak"]
+[ext_resource type="Texture2D" uid="uid://b7bto52dsf1xs" path="res://assets/sprites/food/ingredients/top.png" id="5_lgkta"]
+
+[node name="BurgerVisual" type="Node2D" unique_id=545350954]
+scale = Vector2(0.8, 0.8)
+script = ExtResource("1_5vrpn")
+
+[node name="LayerBunBottom" type="Sprite2D" parent="." unique_id=373813889]
+position = Vector2(0, 9.85)
+texture = ExtResource("1_oh5sf")
+
+[node name="LayerPatty" type="Sprite2D" parent="." unique_id=1993806136]
+position = Vector2(0, 5.035)
+texture = ExtResource("2_5vrpn")
+
+[node name="LayerTomato" type="Sprite2D" parent="." unique_id=1097424891]
+position = Vector2(0, 3.37)
+texture = ExtResource("3_i4dwh")
+
+[node name="LayerLettuce" type="Sprite2D" parent="." unique_id=367777244]
+position = Vector2(0, 2.255)
+texture = ExtResource("4_db0ak")
+
+[node name="LayerBunTop" type="Sprite2D" parent="." unique_id=888225437]
+texture = ExtResource("5_lgkta")
+region_rect = Rect2(0, 0, 32, 18.96563)

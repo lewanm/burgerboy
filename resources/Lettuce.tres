@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bcmivu5vvkpab"]
+
+[ext_resource type="Texture2D" uid="uid://ddpgpjm41qync" path="res://assets/sprites/food/ingredients/lechuga.png" id="1_fjcys"]
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="2_y0oqm"]
+
+[resource]
+script = ExtResource("2_y0oqm")
+id = "lettuce"
+display_name = "Lechuga"
+default_texture = ExtResource("1_fjcys")
+price = 1
+satiety = 1
+metadata/_custom_type_script = "uid://cmlrex3rhdkos"

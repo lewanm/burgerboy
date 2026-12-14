@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2sgwwpw15ptn"
-path="res://.godot/imported/green_soda.png-37740604a1f9b5ec4e716700512c3047.ctex"
+uid="uid://ddoqdatujyx53"
+path="res://.godot/imported/freidora.png-774f1738f8036b40bcf726ec987177ed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/green_soda.png"
-dest_files=["res://.godot/imported/green_soda.png-37740604a1f9b5ec4e716700512c3047.ctex"]
+source_file="res://assets/sprites/stations/freidora.png"
+dest_files=["res://.godot/imported/freidora.png-774f1738f8036b40bcf726ec987177ed.ctex"]
 
 [params]
 

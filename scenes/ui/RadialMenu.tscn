@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cbxekf858oiln" path="res://scenes/ui/RadialMenu.gd" id="1_rwrmv"]
 [ext_resource type="Texture2D" uid="uid://cqdwromric3gr" path="res://assets/sprites/ui/radialSlot.png" id="2_ltcld"]
+[ext_resource type="PackedScene" uid="uid://do8tiposf5lle" path="res://scenes/ui/BurgerVisual.tscn" id="3_ltcld"]
 
 [node name="RadialMenu" type="Control" unique_id=1722925285]
 layout_mode = 3
@@ -19,6 +20,9 @@ position = Vector2(0, -55)
 texture = ExtResource("2_ltcld")
 
 [node name="IconSprite" type="Sprite2D" parent="SlotTop" unique_id=1397743910]
+
+[node name="BurgerVisual" parent="SlotTop" unique_id=545350954 instance=ExtResource("3_ltcld")]
+position = Vector2(0, -0.99999994)
 
 [node name="SlotRight" type="Node2D" parent="." unique_id=195211008]
 position = Vector2(55, 0)

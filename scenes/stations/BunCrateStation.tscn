@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dl155xabdhhvj"]
+
+[ext_resource type="PackedScene" uid="uid://btcykefg4qahj" path="res://scenes/stations/BaseStation.tscn" id="1_nyw3j"]
+[ext_resource type="Script" uid="uid://f6pe6csjkps2" path="res://scenes/stations/DispenserStation.gd" id="2_ovsaq"]
+[ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="3_s7j0f"]
+[ext_resource type="Resource" uid="uid://cbufk4druwrmm" path="res://resources/Bun.tres" id="4_ovsaq"]
+[ext_resource type="Texture2D" uid="uid://c2sqbl7033rnn" path="res://assets/sprites/stations/panes.png" id="4_ys3qx"]
+
+[node name="BunCrateStation" unique_id=1388463956 instance=ExtResource("1_nyw3j")]
+script = ExtResource("2_ovsaq")
+items = Array[ExtResource("3_s7j0f")]([ExtResource("4_ovsaq")])
+initial_state = 0
+
+[node name="Sprite2D" parent="." index="0" unique_id=195431342]
+texture = ExtResource("4_ys3qx")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1863894798]
+position = Vector2(0, 40)
+scale = Vector2(4.15, 3.3)

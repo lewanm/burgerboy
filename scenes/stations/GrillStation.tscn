@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dwu3uhjqgiyvk"]
+
+[ext_resource type="PackedScene" uid="uid://btcykefg4qahj" path="res://scenes/stations/BaseStation.tscn" id="1_uo0t2"]
+[ext_resource type="Script" uid="uid://3voc1g5ukecw" path="res://scenes/stations/CookingStation.gd" id="2_gg1kl"]
+[ext_resource type="Texture2D" uid="uid://cbp7rhx18l27w" path="res://assets/sprites/stations/cocina.png" id="3_ipr8i"]
+[ext_resource type="Texture2D" uid="uid://b17w3ehxuku42" path="res://assets/sprites/ui/progressbarUnder.png" id="4_f2ly2"]
+[ext_resource type="Texture2D" uid="uid://b4ws71pb8y573" path="res://assets/sprites/ui/progressbarProgressWhite.png" id="5_2jmap"]
+
+[node name="GrillStation" unique_id=1388463956 instance=ExtResource("1_uo0t2")]
+script = ExtResource("2_gg1kl")
+allowed_item_id = "hamburger"
+cook_duration = 5.0
+burn_duration = 4.0
+submerge_bottom_ratio = 0.0
+station_name = "Plancha"
+
+[node name="Sprite2D" parent="." index="0" unique_id=195431342]
+position = Vector2(0, -28)
+texture = ExtResource("3_ipr8i")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1863894798]
+position = Vector2(0, -28)
+scale = Vector2(2.4, 2.645)
+
+[node name="ItemSprite" type="Sprite2D" parent="." index="2" unique_id=1565317733]
+position = Vector2(0, -38)
+scale = Vector2(0.8, 0.8)
+
+[node name="CookProgressBar" type="TextureProgressBar" parent="." index="3" unique_id=749581568]
+visible = false
+offset_left = -22.5
+offset_top = -70.0
+offset_right = 22.5
+offset_bottom = -62.0
+step = 0.1
+texture_under = ExtResource("4_f2ly2")
+texture_progress = ExtResource("5_2jmap")

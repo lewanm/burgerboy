@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://br5o4r8yacjmn"]
+
+[ext_resource type="Texture2D" uid="uid://dirxfjtq6d1nu" path="res://assets/sprites/stations/mesa de armado.png" id="1_0s5h0"]
+[ext_resource type="PackedScene" uid="uid://bph4stcd7hucw" path="res://scenes/stations/AssemblyStation.tscn" id="2_sudwj"]
+
+[node name="AssemblyTable" type="StaticBody2D" unique_id=1542312530]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=801746094]
+scale = Vector2(1, 1.25)
+texture = ExtResource("1_0s5h0")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1113357800]
+polygon = PackedVector2Array(-37, 46, 37, 46, 52, 10, 52, -9, 43, -31, -43, -31, -52, -8, -52, 10)
+
+[node name="Left" parent="." unique_id=1388463956 instance=ExtResource("2_sudwj")]
+position = Vector2(-18.47, -4.64)
+
+[node name="Right" parent="." unique_id=734719572 instance=ExtResource("2_sudwj")]
+position = Vector2(18.79, -4.64)
+tray_side = 1

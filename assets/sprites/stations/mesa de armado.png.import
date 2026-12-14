@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cstrpfnbnaluh"
-path="res://.godot/imported/blue_soda.png-83e45bf55d45128563e1b9fc9fb13945.ctex"
+uid="uid://dirxfjtq6d1nu"
+path="res://.godot/imported/mesa de armado.png-7da3d16918d82c35d6ef767cf220e693.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/blue_soda.png"
-dest_files=["res://.godot/imported/blue_soda.png-83e45bf55d45128563e1b9fc9fb13945.ctex"]
+source_file="res://assets/sprites/stations/mesa de armado.png"
+dest_files=["res://.godot/imported/mesa de armado.png-7da3d16918d82c35d6ef767cf220e693.ctex"]
 
 [params]
 

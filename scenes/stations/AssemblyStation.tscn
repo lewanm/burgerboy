@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bph4stcd7hucw"]
+
+[ext_resource type="PackedScene" uid="uid://btcykefg4qahj" path="res://scenes/stations/BaseStation.tscn" id="1_rok1d"]
+[ext_resource type="Script" uid="uid://4qhyvgtw2bam" path="res://scenes/stations/AssemblyStation.gd" id="2_f23os"]
+[ext_resource type="Texture2D" uid="uid://dirxfjtq6d1nu" path="res://assets/sprites/stations/mesa de armado.png" id="3_e245q"]
+[ext_resource type="Texture2D" uid="uid://clg1avv4jxlwj" path="res://assets/sprites/food/bolsita.png" id="3_tv8cd"]
+[ext_resource type="PackedScene" uid="uid://do8tiposf5lle" path="res://scenes/ui/BurgerVisual.tscn" id="4_tv8cd"]
+[ext_resource type="Texture2D" uid="uid://vjlc51ov36n8" path="res://assets/sprites/food/orden papas fritas.png" id="8_22dmq"]
+[ext_resource type="Texture2D" uid="uid://2sgwwpw15ptn" path="res://assets/sprites/food/drinks/green_soda.png" id="9_q7nwx"]
+
+[node name="AssemblyStation" unique_id=1388463956 instance=ExtResource("1_rok1d")]
+script = ExtResource("2_f23os")
+tray_side = 0
+tray_offset_x = 9.0
+bag_texture = ExtResource("3_tv8cd")
+assembled_burger_icon = null
+station_name = "AssemlyStation"
+
+[node name="Sprite2D" parent="." index="0" unique_id=195431342]
+scale = Vector2(1, 1.25)
+texture = ExtResource("3_e245q")
+region_enabled = true
+region_rect = Rect2(10.052376, 3.93608, 31.069191, 56.062553)
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1863894798]
+scale = Vector2(1.055, 3.215)
+
+[node name="BurgerVisual" parent="." index="2" unique_id=545350954 instance=ExtResource("4_tv8cd")]
+position = Vector2(0, -29.825)
+
+[node name="FriesSprite" type="Sprite2D" parent="." index="3" unique_id=257754026]
+position = Vector2(0, -8.615)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("8_22dmq")
+
+[node name="DrinkSprite" type="Sprite2D" parent="." index="4" unique_id=1467011467]
+position = Vector2(0, 13.29)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("9_q7nwx")
