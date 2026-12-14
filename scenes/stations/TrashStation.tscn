@@ -4,18 +4,23 @@
 [ext_resource type="Script" uid="uid://bhtu8upgdclec" path="res://scenes/stations/TrashStation.gd" id="2_c0g7a"]
 [ext_resource type="Texture2D" uid="uid://bs2c87463ljhq" path="res://assets/sprites/stations/trash.png" id="3_oskl6"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_p2mtb"]
-size = Vector2(20, 33.5)
+[sub_resource type="CircleShape2D" id="CircleShape2D_0s5h0"]
 
 [node name="TrashStation" unique_id=1388463956 instance=ExtResource("1_p2mtb")]
 script = ExtResource("2_c0g7a")
 station_name = "Tacho de Basura"
 
 [node name="Sprite2D" parent="." index="0" unique_id=195431342]
-position = Vector2(0, -30)
+position = Vector2(0, -24)
 texture = ExtResource("3_oskl6")
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=1863894798]
+visible = false
 position = Vector2(-0.75, -15)
-rotation = 1.5707964
-shape = SubResource("RectangleShape2D_p2mtb")
+scale = Vector2(1.82, 0.58)
+shape = SubResource("CircleShape2D_0s5h0")
+disabled = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." index="2" unique_id=1520717209]
+scale = Vector2(1, 1.7975502)
+polygon = PackedVector2Array(-20, -2.2252507, -11, 2.2252507, 8, 2.2252507, 19, -1.668938, 19, -8.34469, 12, -11.682567, -13, -11.682567, -20, -8.34469)

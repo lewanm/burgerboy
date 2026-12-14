@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://cmlrex3rhdkos" path="res://scripts/resources/ItemData.gd" id="2_ol3eu"]
 [ext_resource type="Resource" uid="uid://xwt3i3qu30ev" path="res://resources/Fries.tres" id="3_od3lo"]
 [ext_resource type="Resource" uid="uid://b6t15v384qanj" path="res://resources/Hamburger.tres" id="4_ch5xa"]
-[ext_resource type="Resource" uid="uid://bcmivu5vvkpab" path="res://resources/Letucce.tres" id="5_3vg1f"]
+[ext_resource type="Resource" uid="uid://bcmivu5vvkpab" path="res://resources/Lettuce.tres" id="5_3vg1f"]
 [ext_resource type="Resource" uid="uid://1qjbogjehl1n" path="res://resources/Tomato.tres" id="6_ol3eu"]
 [ext_resource type="Texture2D" uid="uid://xgsea445sdms" path="res://assets/sprites/stations/heladera.png" id="7_3vg1f"]
 

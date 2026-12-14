@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cstrpfnbnaluh"
-path="res://.godot/imported/blue_soda.png-83e45bf55d45128563e1b9fc9fb13945.ctex"
+uid="uid://wnkmykjsr8c1"
+path="res://.godot/imported/fries_raw.png-f64935c383c9c5cb23575521eea48d52.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/blue_soda.png"
-dest_files=["res://.godot/imported/blue_soda.png-83e45bf55d45128563e1b9fc9fb13945.ctex"]
+source_file="res://assets/sprites/food/ingredients/fries_raw.png"
+dest_files=["res://.godot/imported/fries_raw.png-f64935c383c9c5cb23575521eea48d52.ctex"]
 
 [params]
 

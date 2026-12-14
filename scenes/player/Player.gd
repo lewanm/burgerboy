@@ -6,6 +6,7 @@ extends CharacterBody2D
 @onready var body_sprite: Sprite2D = $BodySprite
 @onready var hold_point: Marker2D = $HoldPoint
 @onready var held_item_sprite: Sprite2D = $HoldPoint/HeldItemSprite
+@onready var held_burger_visual: BurgerVisual = $HoldPoint/HeldBurgerVisual
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
 @onready var interaction_pivot: Node2D = $InteractionPivot
 @onready var interaction_area: Area2D = $InteractionPivot/InteractionArea
@@ -39,12 +40,20 @@ func _physics_process(_delta: float) -> void:
 # Método público para equipar o vaciar el ítem en mano desde las estaciones
 func set_held_item(item: ItemData) -> void:
 	held_item = item
-	if held_item != null:
-		held_item_sprite.texture = held_item.get_current_texture()
-		held_item_sprite.visible = held_item_sprite.texture != null
-	else:
+	if held_item == null:
 		held_item_sprite.texture = null
 		held_item_sprite.visible = false
+		held_burger_visual.visible = false
+		return
+
+	if held_item.is_burger():
+		held_item_sprite.texture = null
+		held_item_sprite.visible = false
+		held_burger_visual.apply_item(held_item)
+	else:
+		held_burger_visual.visible = false
+		held_item_sprite.texture = held_item.get_current_texture()
+		held_item_sprite.visible = held_item_sprite.texture != null
 
 func _update_interaction_pivot(dir: Vector2) -> void:
 	if abs(dir.x) > abs(dir.y):

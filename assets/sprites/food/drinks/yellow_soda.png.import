@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qwctltah7bku"
-path="res://.godot/imported/hamburger_raw.png-e215e38723906a5edda72011ebe6e912.ctex"
+uid="uid://bx5uesp5xqygk"
+path="res://.godot/imported/yellow_soda.png-d5bf07a2257b9dc582975c598131b9d7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/hamburger_raw.png"
-dest_files=["res://.godot/imported/hamburger_raw.png-e215e38723906a5edda72011ebe6e912.ctex"]
+source_file="res://assets/sprites/food/drinks/yellow_soda.png"
+dest_files=["res://.godot/imported/yellow_soda.png-d5bf07a2257b9dc582975c598131b9d7.ctex"]
 
 [params]
 

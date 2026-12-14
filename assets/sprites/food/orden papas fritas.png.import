@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bx5uesp5xqygk"
-path="res://.godot/imported/yellow_soda.png-c36fa68924185831da443ad9ebb9cf29.ctex"
+uid="uid://vjlc51ov36n8"
+path="res://.godot/imported/orden papas fritas.png-e7f24d52f12845f0c594a97e92959142.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/yellow_soda.png"
-dest_files=["res://.godot/imported/yellow_soda.png-c36fa68924185831da443ad9ebb9cf29.ctex"]
+source_file="res://assets/sprites/food/orden papas fritas.png"
+dest_files=["res://.godot/imported/orden papas fritas.png-e7f24d52f12845f0c594a97e92959142.ctex"]
 
 [params]
 

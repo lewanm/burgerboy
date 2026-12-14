@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bnekdcap5haqc"
-path="res://.godot/imported/pan.png-b5f02a98ebd86e6362d2b194be8a75c7.ctex"
+uid="uid://dce743bgts1hs"
+path="res://.godot/imported/bottom.png-39a917b6e931e54c7a36a25678103713.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/pan.png"
-dest_files=["res://.godot/imported/pan.png-b5f02a98ebd86e6362d2b194be8a75c7.ctex"]
+source_file="res://assets/sprites/food/ingredients/bottom.png"
+dest_files=["res://.godot/imported/bottom.png-39a917b6e931e54c7a36a25678103713.ctex"]
 
 [params]
 

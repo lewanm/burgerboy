@@ -3,7 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://bm2a4x5o8d2yy" path="res://assets/sprites/player/player_walking.png" id="1_8afob"]
 [ext_resource type="Script" uid="uid://b5w7m4wud07ug" path="res://scenes/player/Player.gd" id="1_gmlin"]
 [ext_resource type="Texture2D" uid="uid://bxlvupb1d0opt" path="res://assets/sprites/player/player_hold.png" id="2_dovo2"]
-[ext_resource type="Texture2D" uid="uid://bx5uesp5xqygk" path="res://assets/sprites/food/yellow_soda.png" id="3_lvxji"]
+[ext_resource type="Texture2D" uid="uid://bx5uesp5xqygk" path="res://assets/sprites/food/drinks/yellow_soda.png" id="3_lvxji"]
+[ext_resource type="PackedScene" uid="uid://do8tiposf5lle" path="res://scenes/ui/BurgerVisual.tscn" id="4_p47bc"]
 
 [sub_resource type="Animation" id="Animation_dovo2"]
 length = 0.001
@@ -1231,9 +1232,7 @@ _data = {
 &"walk_up": SubResource("Animation_qek5x")
 }
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_l0or5"]
-radius = 8.0
-height = 16.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_0s5h0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gedd2"]
 size = Vector2(22, 41)
@@ -1243,7 +1242,6 @@ collision_layer = 2
 collision_mask = 5
 motion_mode = 1
 script = ExtResource("1_gmlin")
-move_speed = null
 
 [node name="BodySprite" type="Sprite2D" parent="." unique_id=1324663895]
 position = Vector2(0, -30)
@@ -1259,14 +1257,15 @@ rotation = -0.17453292
 visible = false
 texture = ExtResource("3_lvxji")
 
+[node name="HeldBurgerVisual" parent="HoldPoint" unique_id=545350954 instance=ExtResource("4_p47bc")]
+visible = false
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1857724583]
 libraries/ = SubResource("AnimationLibrary_5gtgg")
 
 [node name="FootCollision" type="CollisionShape2D" parent="." unique_id=1171909745]
-position = Vector2(0, -6)
-rotation = 1.5707964
-scale = Vector2(0.77, 1.46)
-shape = SubResource("CapsuleShape2D_l0or5")
+position = Vector2(0, -10)
+shape = SubResource("CircleShape2D_0s5h0")
 
 [node name="InteractionPivot" type="Node2D" parent="." unique_id=358006258]
 position = Vector2(0, -6)
