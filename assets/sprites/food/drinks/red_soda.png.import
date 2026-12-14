@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0uxru6mjval1"
-path="res://.godot/imported/red_soda.png-0890acac49a1da16eccc2e4677e5d5f3.ctex"
+path="res://.godot/imported/red_soda.png-59b4000bf962db92b27fdbad5d574f23.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/red_soda.png"
-dest_files=["res://.godot/imported/red_soda.png-0890acac49a1da16eccc2e4677e5d5f3.ctex"]
+source_file="res://assets/sprites/food/drinks/red_soda.png"
+dest_files=["res://.godot/imported/red_soda.png-59b4000bf962db92b27fdbad5d574f23.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wnkmykjsr8c1"
-path="res://.godot/imported/fries_raw.png-3c5162a5609c31643901460385cd2ae5.ctex"
+uid="uid://bnekdcap5haqc"
+path="res://.godot/imported/pan.png-7d1390018b913c5dacf396c18b106ed5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/fries_raw.png"
-dest_files=["res://.godot/imported/fries_raw.png-3c5162a5609c31643901460385cd2ae5.ctex"]
+source_file="res://assets/sprites/food/ingredients/pan.png"
+dest_files=["res://.godot/imported/pan.png-7d1390018b913c5dacf396c18b106ed5.ctex"]
 
 [params]
 

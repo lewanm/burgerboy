@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tmxaam6osmf3"
-path="res://.godot/imported/tomate.png-f48840a41097c3244f802e78ea414be5.ctex"
+uid="uid://qwctltah7bku"
+path="res://.godot/imported/hamburger_raw.png-9cf7cf08f88316954a658804f85905ba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/tomate.png"
-dest_files=["res://.godot/imported/tomate.png-f48840a41097c3244f802e78ea414be5.ctex"]
+source_file="res://assets/sprites/food/ingredients/hamburger_raw.png"
+dest_files=["res://.godot/imported/hamburger_raw.png-9cf7cf08f88316954a658804f85905ba.ctex"]
 
 [params]
 

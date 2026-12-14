@@ -20,7 +20,6 @@ func interact(player: Player) -> void:
 
 	_active_player = player
 	_active_player.can_move = false
-	radial_menu.global_position = player.global_position + Vector2(0, -24)
 
 	var options: Array[Dictionary] = []
 	for item in items:
@@ -31,7 +30,7 @@ func interact(player: Player) -> void:
 
 	radial_menu.option_selected.connect(_on_item_selected, CONNECT_ONE_SHOT)
 	radial_menu.menu_closed.connect(_on_menu_closed, CONNECT_ONE_SHOT)
-	radial_menu.open(options)
+	radial_menu.open(options, player)
 
 func _on_item_selected(option_data: Variant) -> void:
 	if _active_player == null:

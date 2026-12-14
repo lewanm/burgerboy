@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ddpgpjm41qync"
-path="res://.godot/imported/lechuga.png-79a7f180e11148c934fd20bf41b28e01.ctex"
+uid="uid://2sgwwpw15ptn"
+path="res://.godot/imported/green_soda.png-9efc530bad439bbbfab425b2af301671.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/food/lechuga.png"
-dest_files=["res://.godot/imported/lechuga.png-79a7f180e11148c934fd20bf41b28e01.ctex"]
+source_file="res://assets/sprites/food/drinks/green_soda.png"
+dest_files=["res://.godot/imported/green_soda.png-9efc530bad439bbbfab425b2af301671.ctex"]
 
 [params]
 

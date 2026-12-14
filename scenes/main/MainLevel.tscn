@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dl155xabdhhvj" path="res://scenes/stations/BunCrateStation.tscn" id="6_lcehq"]
 [ext_resource type="PackedScene" uid="uid://c5n6jhn5ubkt6" path="res://scenes/stations/FryerStation.tscn" id="7_proi3"]
 [ext_resource type="PackedScene" uid="uid://dwu3uhjqgiyvk" path="res://scenes/stations/GrillStation.tscn" id="8_k4wn3"]
+[ext_resource type="PackedScene" uid="uid://br5o4r8yacjmn" path="res://scenes/stations/AssemblyTable.tscn" id="10_k4wn3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sq0qn"]
 size = Vector2(1091, 28)
@@ -66,7 +67,6 @@ y_sort_enabled = true
 
 [node name="Player" parent="Entities" unique_id=1633169057 instance=ExtResource("2_ifbmq")]
 position = Vector2(461, 346)
-move_speed = 220.0
 
 [node name="Stations" type="Node2D" parent="Entities" unique_id=587548242]
 y_sort_enabled = true
@@ -92,6 +92,23 @@ position = Vector2(401, 270)
 [node name="GrillStation" parent="Entities/Stations" unique_id=1760207862 instance=ExtResource("8_k4wn3")]
 position = Vector2(335, 271)
 
+[node name="AssemblyTable" parent="Entities/Stations" unique_id=1542312530 instance=ExtResource("10_k4wn3")]
+position = Vector2(554, 357)
+
+[node name="Sprite2D" parent="Entities/Stations/AssemblyTable" index="0" unique_id=801746094]
+position = Vector2(0, 9.000011)
+scale = Vector2(1, 1.2500002)
+
+[node name="Left" parent="Entities/Stations/AssemblyTable" index="2" unique_id=1388463956 node_paths=PackedStringArray("radial_menu")]
+position = Vector2(-18.47, 4.225)
+radial_menu = NodePath("../../../../CanvasLayer/RadialMenu")
+
+[node name="Right" parent="Entities/Stations/AssemblyTable" index="3" unique_id=734719572 node_paths=PackedStringArray("radial_menu")]
+position = Vector2(18.79, 4.005)
+radial_menu = NodePath("../../../../CanvasLayer/RadialMenu")
+
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1586029450]
 
 [node name="RadialMenu" parent="CanvasLayer" unique_id=1722925285 instance=ExtResource("3_js8fh")]
+
+[editable path="Entities/Stations/AssemblyTable"]
