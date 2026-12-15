@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dpq38repyvsg5"]
+
+[ext_resource type="Script" uid="uid://chfyo356apor4" path="res://scenes/tests/OrderGeneratorTest.gd" id="1_lsjd0"]
+
+[node name="OrderGeneratorTest" type="Node" unique_id=1005615648]
+script = ExtResource("1_lsjd0")

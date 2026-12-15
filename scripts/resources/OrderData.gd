@@ -1,11 +1,19 @@
 class_name OrderData
 extends Resource
 
-@export var burger_recipe: BurgerRecipeData = null
-@export var fries_item: ItemData = null # Arrastrás fries.tres si lleva papas, o null
-@export var drink_item: ItemData = null # Arrastrás la bebida elegida, o null
+enum Channel { COUNTER, DRIVE_THRU }
 
-func get_total_price() -> int:
+const COMBO_DISCOUNT_RATE := 0.20
+
+@export var channel: Channel = Channel.COUNTER
+@export var burger_recipe: BurgerRecipeData = null
+@export var fries_item: ItemData = null
+@export var drink_item: ItemData = null
+
+func has_full_combo() -> bool:
+	return burger_recipe != null and fries_item != null and drink_item != null
+
+func get_raw_price() -> int:
 	var total := 0
 	if burger_recipe != null:
 		total += burger_recipe.get_total_price()
@@ -14,6 +22,12 @@ func get_total_price() -> int:
 	if drink_item != null:
 		total += drink_item.get_total_price()
 	return total
+
+func get_total_price() -> int:
+	var raw := get_raw_price()
+	if has_full_combo():
+		return int(ceili(float(raw) * (1.0 - COMBO_DISCOUNT_RATE)))
+	return raw
 
 func get_total_satiety() -> int:
 	var total := 0
@@ -73,19 +87,3 @@ func matches_bag(bag_item: ItemData) -> bool:
 		return false
 
 	return true
-
-static func create_random_order(
-	recipes: Array[BurgerRecipeData],
-	fries_res: ItemData,
-	available_drinks: Array[ItemData],
-	with_fries: bool = true,
-	with_drink: bool = true
-) -> OrderData:
-	var order := OrderData.new()
-	if not recipes.is_empty():
-		order.burger_recipe = recipes.pick_random()
-	if with_fries:
-		order.fries_item = fries_res
-	if with_drink and not available_drinks.is_empty():
-		order.drink_item = available_drinks.pick_random()
-	return order
